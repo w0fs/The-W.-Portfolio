@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reflection | Nurwahidah Razak</title>
+  <meta name="description" content="Reflection by Nurwahidah Razak on the design choices, challenges and lessons learned while building this website.">
+  <meta name="author" content="Nurwahidah Razak">
+  <meta name="theme-color" content="#FF8FA3">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&amp;family=Fredoka:wght@500;600;700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- reflection.html | Designed and developed by Nurwahidah Razak | IMD318 Individual Project -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div id="top" class="sr-only" tabindex="-1">Top of page</div>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <a class="brand" href="index.html" aria-label="Nurwahidah Razak, go to home page">
+          <span class="brand-logo" aria-hidden="true">NR</span>
+          <span class="brand-text">
+            <span class="brand-name">Nurwahidah Razak</span>
+            <span class="brand-tag">Information Management Student</span>
+          </span>
+        </a>
+        <div class="header-actions">
+          <form class="site-search" action="sitemap.html" method="get" role="search">
+          <label class="sr-only" for="q-top">Search this website</label>
+          <input id="q-top" name="q" type="search" placeholder="Search site…" autocomplete="off">
+          <button type="submit" aria-label="Search"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+        </form>
+          <a class="btn btn--pink btn--sm btn-resume" href="documents/resume.pdf" download data-resume aria-label="Download resume (PDF)"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg><span>Resume</span></a>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+        </div>
+      </div>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="biodata.html">Biodata</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="family.html">Family</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="leadership.html">Leadership</a></li>
+            <li><a href="project.html">Project</a></li>
+            <li><a href="certificates.html">Certificates</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reflection.html" aria-current="page">Reflection</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <form class="site-search" action="sitemap.html" method="get" role="search">
+          <label class="sr-only" for="q-menu">Search this website</label>
+          <input id="q-menu" name="q" type="search" placeholder="Search site…" autocomplete="off">
+          <button type="submit" aria-label="Search"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+        </form>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero" aria-labelledby="page-title">
+      <span class="shape shape--1" aria-hidden="true"></span>
+      <span class="shape shape--2" aria-hidden="true"></span>
+      <span class="shape shape--3" aria-hidden="true"></span>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Reflection</li></ol></nav>
+        <span class="eyebrow">Looking back</span>
+        <h1 id="page-title">Project Reflection</h1>
+        <p class="lead">My thoughts on designing and building this personal resume website.</p>
+        <ul class="page-toc" aria-label="On this page"><li><a href="#starting">Starting point</a></li><li><a href="#design">Design choices</a></li><li><a href="#challenges">Challenges</a></li><li><a href="#lessons">Lessons learned</a></li><li><a href="#overall">Overall experience</a></li></ul>
+      </div>
+    </section>
+
+    <section class="section" id="starting" aria-labelledby="start-title">
+      <div class="container" style="max-width:900px">
+        <blockquote class="card card--lavender big-quote reveal">
+          <h2 id="start-title" style="font-size:1.5rem">Where it began</h2>
+          <p>During the website development process, I faced several challenges, particularly in learning HTML and CSS, arranging website layouts, and making the website responsive. These challenges helped me improve my technical skills, develop problem-solving abilities, and gain a better understanding of web design.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="design" aria-labelledby="design-title">
+      <div class="container" style="max-width:900px">
+        <article class="card reveal">
+          <div class="card-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 17l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg></div>
+          <h2 id="design-title" style="font-size:1.6rem">Design choices</h2>
+          <p>I chose a <span class="text-pink"><b>playful</b></span> <span class="text-lavender"><b>pastel</b></span> theme because it reflects my creative and friendly personality, while rounded cards, soft shadows and clean spacing keep the website looking professional. I used six main colours – bubblegum pink, lavender, butter yellow, mint, peach and warm cream – and kept the text in a dark plum colour so it stays easy to read.</p>
+          <p>For typography I paired a rounded heading font with a clear body font. Every page shares the same header, navigation, footer and colour palette so visitors always know where they are. My downloadable resume uses a different, <em>minimal navy and grey</em> design because a printed resume should look formal.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="challenges" aria-labelledby="ch-title">
+      <div class="container">
+        <h2 id="ch-title" class="center reveal">Challenges and how I handled them</h2>
+        <div class="table-wrap reveal" tabindex="0" role="region" aria-labelledby="ch-caption">
+          <table class="table-stack table-visual">
+            <caption id="ch-caption">Main challenges during development</caption>
+            <thead><tr><th scope="col">Challenge</th><th scope="col">Category</th><th scope="col">What I did</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" data-label="Challenge"><span class="cert-title-cell"><span class="table-icon table-icon--lavender"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"/></svg></span>Learning HTML and CSS</span></th><td data-label="Category"><span class="level level--lavender">Technical skills</span></td><td data-label="What I did">Practised one element at a time – headings, lists, tables, images – and checked the result in the browser after every change.</td></tr>
+              <tr><th scope="row" data-label="Challenge"><span class="cert-title-cell"><span class="table-icon table-icon--pink"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>Arranging layouts</span></th><td data-label="Category"><span class="level level--pink">Layout &amp; design</span></td><td data-label="What I did">Used CSS Flexbox for rows of buttons and CSS Grid for cards and galleries, which made layouts much easier to control.</td></tr>
+              <tr><th scope="row" data-label="Challenge"><span class="cert-title-cell"><span class="table-icon table-icon--mint"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18h2"/></svg></span>Making the website responsive</span></th><td data-label="Category"><span class="level level--mint">Responsive design</span></td><td data-label="What I did">Added media queries so the menu collapses into a button and columns stack on tablets and phones.</td></tr>
+              <tr><th scope="row" data-label="Challenge"><span class="cert-title-cell"><span class="table-icon table-icon--peach"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg></span>Image map on small screens</span></th><td data-label="Category"><span class="level level--peach">Interactivity</span></td><td data-label="What I did">Image map coordinates do not shrink with the picture, so I used JavaScript to rescale them and added a simple list of links for phones.</td></tr>
+              <tr><th scope="row" data-label="Challenge"><span class="cert-title-cell"><span class="table-icon table-icon--butter"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>Showing the correct Malaysia time</span></th><td data-label="Category"><span class="level level--butter">Scripting</span></td><td data-label="What I did">Used JavaScript&rsquo;s <code>Intl.DateTimeFormat</code> with the <code>Asia/Kuala_Lumpur</code> time zone so the clock is correct for every visitor.</td></tr>
+              <tr><th scope="row" data-label="Challenge"><span class="cert-title-cell"><span class="table-icon table-icon--pink"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></span>Protecting personal data</span></th><td data-label="Category"><span class="level level--pink">Privacy</span></td><td data-label="What I did">Masked the student ID and identity card numbers on my certificates and hid my phone number behind a WhatsApp button.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="lessons" aria-labelledby="ls-title">
+      <div class="container grid grid-2">
+        <article class="card card--mint reveal">
+          <div class="card-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12l3 3 5-6"/></svg></div>
+          <h2 id="ls-title" style="font-size:1.5rem">Lessons learned</h2>
+          <ul class="list-check">
+            <li>Plan the pages and folder structure before writing code.</li>
+            <li>Use clear, systematic file names – it prevents broken links.</li>
+            <li>Test often on different screen sizes.</li>
+            <li>Accessibility matters: alt text, keyboard navigation and good contrast help every visitor.</li>
+          </ul>
+        </article>
+        <article class="card card--pink reveal">
+          <div class="card-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.8 6 6.2.5-4.7 4.1 1.5 6.4-5.8-3.4-5.8 3.4 1.5-6.4L3 9.5 9.2 9z"/></svg></div>
+          <h2 style="font-size:1.5rem">Skills developed</h2>
+          <ul class="list-star">
+            <li>Writing semantic HTML5 structure</li>
+            <li>Styling with CSS variables, Flexbox, Grid and animations</li>
+            <li>Adding interactivity with JavaScript</li>
+            <li>Organising content – a key skill in information management</li>
+            <li>Publishing a website with GitHub Pages</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="files-title">
+      <div class="container" style="max-width:900px">
+        <h2 id="files-title" class="reveal">How I organised my files</h2>
+        <p class="reveal">As an Information Management student, I organised the website files the same way I would organise records – with a clear, logical structure:</p>
+        <pre class="reveal" aria-label="Website folder structure">personal-portfolio/
+├── index.html            ← Home
+├── biodata.html          ← About me
+├── education.html
+├── experience.html
+├── family.html
+├── skills.html
+├── leadership.html
+├── project.html
+├── certificates.html
+├── gallery.html
+├── reflection.html
+├── sitemap.html
+├── contact.html
+├── css/style.css         ← one stylesheet for every page
+├── js/script.js          ← clock, typing, lightbox, search…
+├── images/               ← photos + thumbs/ folder
+├── documents/resume.pdf
+└── media/audio, media/video</pre>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="overall" aria-labelledby="ov2-title">
+      <div class="container" style="max-width:900px">
+        <article class="card card--butter reveal">
+          <h2 id="ov2-title" style="font-size:1.6rem">Overall experience</h2>
+          <p>Building this website was challenging but rewarding. It brought together my interest in design and my studies in information management, because a good website is really about organising information so people can find it easily. I am proud that the final website presents my education, experience, family and achievements in one place, and I will keep improving it as I learn more.</p>
+          <p style="margin:0"><a class="btn btn--sm" href="sitemap.html">Explore every page in the sitemap →</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-labelledby="footer-about">
+          <h2 id="footer-about">About this website</h2>
+          <p class="ownership">Designed and developed by Nurwahidah Razak.</p>
+          <p>This personal resume website was created as an individual project for the IMD318 course at <abbr title="Universiti Teknologi MARA">UiTM</abbr> Johor Branch, Segamat Campus.</p>
+          <p class="footer-meta">
+            <strong>Website created:</strong> <time data-created datetime="2026-11-27">27 November 2026</time><br>
+            <strong>Last updated:</strong> <time data-last-updated datetime="2026-11-27">27 November 2026</time><br>
+            <strong>Today (MYT):</strong> <span data-today>Malaysia date loads here</span>
+          </p>
+        </section>
+        <nav aria-labelledby="footer-links">
+          <h2 id="footer-links">Quick links</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li><li><a href="biodata.html">Biodata</a></li><li><a href="education.html">Education</a></li><li><a href="experience.html">Experience</a></li><li><a href="family.html">Family</a></li><li><a href="skills.html">Skills</a></li><li><a href="leadership.html">Leadership</a></li><li><a href="project.html">Project</a></li><li><a href="certificates.html">Certificates</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reflection.html">Reflection</a></li><li><a href="contact.html">Contact</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="footer-contact">
+          <h2 id="footer-contact">Get in touch</h2>
+          <p><a href="mailto:nurwahidahrazak3@gmail.com">nurwahidahrazak3@gmail.com</a></p>
+          <div class="social-row">
+            <a class="social-btn social-btn--wa" href="https://wa.me/601170753601" target="_blank" rel="noopener noreferrer" aria-label="Chat with me on WhatsApp (opens in a new tab)"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4.1A8 8 0 1 1 8.2 18.7z"/><path d="M9 8.5c0 3.2 3.3 6.5 6.5 6.5l1-1.6-2-1-1 .9c-1-.5-2.2-1.7-2.7-2.7l.9-1-1-2z"/></svg></a>
+            <a class="social-btn social-btn--ig" href="https://www.instagram.com/w0fs._/" target="_blank" rel="noopener noreferrer" aria-label="Visit my Instagram profile (opens in a new tab)"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+            <a class="social-btn social-btn--mail" href="mailto:nurwahidahrazak3@gmail.com" aria-label="Send me an email"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+          </div>
+          <p class="mt-2"><a href="documents/resume.pdf" download data-resume>Download my resume (PDF)</a></p>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Nurwahidah Razak. All rights reserved.</p>
+        <p><a href="sitemap.html">Sitemap</a> · <a href="#top">Back to top</a></p>
+      </div>
+    </div>
+  </footer>
+  <button class="back-to-top" type="button" aria-label="Back to top"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+</body>
+</html>

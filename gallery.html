@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Nurwahidah Razak</title>
+  <meta name="description" content="A digital scrapbook of Nurwahidah Razak's memories: family moments, personal moments, education and activities.">
+  <meta name="author" content="Nurwahidah Razak">
+  <meta name="theme-color" content="#FF8FA3">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&amp;family=Fredoka:wght@500;600;700&amp;family=Nunito:wght@400;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <!-- gallery.html | Designed and developed by Nurwahidah Razak | IMD318 Individual Project -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div id="top" class="sr-only" tabindex="-1">Top of page</div>
+  <header class="site-header">
+    <div class="container">
+      <div class="header-top">
+        <a class="brand" href="index.html" aria-label="Nurwahidah Razak, go to home page">
+          <span class="brand-logo" aria-hidden="true">NR</span>
+          <span class="brand-text">
+            <span class="brand-name">Nurwahidah Razak</span>
+            <span class="brand-tag">Information Management Student</span>
+          </span>
+        </a>
+        <div class="header-actions">
+          <form class="site-search" action="sitemap.html" method="get" role="search">
+          <label class="sr-only" for="q-top">Search this website</label>
+          <input id="q-top" name="q" type="search" placeholder="Search site…" autocomplete="off">
+          <button type="submit" aria-label="Search"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+        </form>
+          <a class="btn btn--pink btn--sm btn-resume" href="documents/resume.pdf" download data-resume aria-label="Download resume (PDF)"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></svg><span>Resume</span></a>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Menu</span></button>
+        </div>
+      </div>
+      <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="biodata.html">Biodata</a></li>
+            <li><a href="education.html">Education</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="family.html">Family</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="leadership.html">Leadership</a></li>
+            <li><a href="project.html">Project</a></li>
+            <li><a href="certificates.html">Certificates</a></li>
+            <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+            <li><a href="reflection.html">Reflection</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <form class="site-search" action="sitemap.html" method="get" role="search">
+          <label class="sr-only" for="q-menu">Search this website</label>
+          <input id="q-menu" name="q" type="search" placeholder="Search site…" autocomplete="off">
+          <button type="submit" aria-label="Search"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+        </form>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- =====================================================
+         GALLERY PAGE (redesigned as a digital memory collection)
+         Filters + lightbox use the existing initFilter() and initLightbox() in js/script.js.
+         Category cards use initMemoryShortcuts() (gallery only).
+         Styles: classes starting with mem- at the end of css/style.css
+         ===================================================== -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <span class="shape shape--1" aria-hidden="true"></span>
+      <span class="shape shape--2" aria-hidden="true"></span>
+      <span class="shape shape--3" aria-hidden="true"></span>
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="index.html">Home</a></li><li aria-current="page">Gallery</li></ol></nav>
+        <span class="eyebrow">My digital scrapbook</span>
+        <h1 id="page-title">Gallery</h1>
+        <p class="lead">A collection of my favourite memories: family moments, personal milestones and university life.</p>
+      </div>
+    </section>
+
+    <!-- Collection overview: each card jumps to its filter -->
+    <section class="section mem-overview" aria-labelledby="col-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Memory collection</span><h2 id="col-title">Browse by category</h2></div>
+        <ul class="mem-cats reveal">
+          <li><button class="mem-cat mem-cat--pink" type="button" data-mem-jump="family">
+            <span class="mem-cat-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/></svg></span>
+            <span class="mem-cat-name">Family Moments</span>
+            <span class="mem-cat-text">My little family, my parents and my in-laws.</span>
+            <span class="mem-cat-count">5 photos</span>
+          </button></li>
+          <li><button class="mem-cat mem-cat--lavender" type="button" data-mem-jump="personal">
+            <span class="mem-cat-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.8 6 6.2.5-4.7 4.1 1.5 6.4-5.8-3.4-5.8 3.4 1.5-6.4L3 9.5 9.2 9z"/></svg></span>
+            <span class="mem-cat-name">Personal Moments</span>
+            <span class="mem-cat-text">Portraits, special occasions and daily memories.</span>
+            <span class="mem-cat-count">1 photo · more soon</span>
+          </button></li>
+          <li><button class="mem-cat mem-cat--mint" type="button" data-mem-jump="education">
+            <span class="mem-cat-icon"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span>
+            <span class="mem-cat-name">Education &amp; Activities</span>
+            <span class="mem-cat-text">University life, internship work and achievements.</span>
+            <span class="mem-cat-count">8 photos</span>
+          </button></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="memories" aria-labelledby="gal-title">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Photo collection</span><h2 id="gal-title">All memories</h2><p>Select a photo to view it larger.</p></div>
+        <div class="filter-bar mem-filter" role="group" aria-label="Filter photos by category">
+          <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="family" aria-pressed="false">Family</button>
+          <button class="filter-btn" type="button" data-filter="personal" aria-pressed="false">Personal</button>
+          <button class="filter-btn" type="button" data-filter="education" aria-pressed="false">Education</button>
+        </div>
+        <p id="filter-status" class="sr-only" role="status" aria-live="polite"></p>
+
+        <!-- Masonry grid: photos keep their real proportions (no cropping or stretching).
+             To add a photo: replace a "mem-placeholder" figure with a photo figure like the ones above it. -->
+        <div class="mem-grid">
+          <figure class="gallery-item mem-item mem-item--pink" data-category="family">
+            <a class="mem-thumb" href="images/family/IMG_3158.jpeg" data-lightbox="gallery" data-caption="My little family, my greatest blessing"><img src="images/family/thumbs/IMG_3158.jpeg" alt="Nurwahidah seated on a wooden bench beside her husband, who holds their baby son; all three wear matching dark green outfits in a vintage-style living room" loading="lazy" width="900" height="600"></a>
+            <figcaption><span class="mem-tag">My Little Family</span><strong>My little family, my greatest blessing</strong></figcaption>
+          </figure>
+          <figure class="gallery-item mem-item mem-item--pink" data-category="family">
+            <a class="mem-thumb" href="images/family/IMG_3198.jpeg" data-lightbox="gallery" data-caption="With my parents, three generations together"><img src="images/family/thumbs/IMG_3198.jpeg" alt="Nurwahidah’s father and mother standing beside Nurwahidah, who holds her baby son, and her husband, all in matching green attire in a vintage-style living room" loading="lazy" width="900" height="600"></a>
+            <figcaption><span class="mem-tag">Parents Side</span><strong>With my parents, three generations together</strong></figcaption>
+          </figure>
+          <figure class="gallery-item mem-item mem-item--pink" data-category="family">
+            <a class="mem-thumb" href="images/family/IMG_9333.jpeg" data-lightbox="gallery" data-caption="Family outing with my in-laws at Zoo Taiping"><img src="images/family/thumbs/IMG_9333.jpeg" alt="Nurwahidah’s husband’s extended family posing together during a family outing at Zoo Taiping and Night Safari, framed by an illustrated backdrop of animals and a rainbow" loading="lazy" width="900" height="675"></a>
+            <figcaption><span class="mem-tag">In-Laws</span><strong>Family outing with my in-laws at Zoo Taiping</strong></figcaption>
+          </figure>
+          <figure class="gallery-item mem-item mem-item--pink" data-category="family">
+            <a class="mem-thumb" href="images/family-photo-2.jpg" data-lightbox="gallery" data-caption="A portrait with my husband"><img src="images/thumbs/family-photo-2.jpg" alt="Nurwahidah smiling with her hands on her husband’s shoulders as he sits on a carved wooden chair" loading="lazy" width="373" height="560"></a>
+            <figcaption><span class="mem-tag">My Little Family</span><strong>A portrait with my husband</strong></figcaption>
+          </figure>
+          <figure class="gallery-item mem-item mem-item--pink" data-category="family">
+            <a class="mem-thumb" href="images/family-photo-3.jpg" data-lightbox="gallery" data-caption="Our first family portrait with our child"><img src="images/thumbs/family-photo-3.jpg" alt="Nurwahidah seated holding her baby while her husband stands beside them, next to a grandfather clock" loading="lazy" width="373" height="560"></a>
+            <figcaption><span class="mem-tag">My Little Family</span><strong>Our first family portrait with our child</strong></figcaption>
+          </figure>
+          <figure class="gallery-item mem-item mem-item--lavender" data-category="personal">
+            <a class="mem-thumb" href="images/profile-photo.jpg" data-lightbox="gallery" data-caption="My profile photograph"><img src="images/thumbs/profile-photo.jpg" alt="Formal portrait of Nurwahidah Razak wearing a red hijab and black blazer against a light grey background" loading="lazy" width="448" height="560"></a>
+            <figcaption><span class="mem-tag">Portrait</span><strong>My profile photograph</strong></figcaption>
+          </figure>
+          <figure class="gallery-item mem-item mem-item--mint" data-category="education">
+            <a class="mem-thumb" href="images/project-homepage.jpg" data-lightbox="gallery" data-caption="Internship project: My Ambilan KKTK homepage"><img src="images/thumbs/project-homepage.jpg" alt="Screenshot of the My Ambilan KKTK homepage showing the Kolej Komuniti Tanjong Karang building and a sidebar menu" loading="lazy" width="560" height="293"></a>
+            <figcaption><span class="mem-tag">Internship project</span><strong>Internship project: My Ambilan KKTK homepage</strong></figcaption>
+          </figure>
+          <figure class="gallery-item mem-item mem-item--mint" data-category="education">
+            <a class="mem-thumb" href="images/certificate-deans-award-sem1.jpg" data-lightbox="gallery" data-caption="Dean's Award – Semester 1, Session 2023/2024"><img src="images/thumbs/certificate-deans-award-sem1.jpg" alt="Dean's Award certificate from Universiti Teknologi MARA for Session 1 2023/2024, Semester 1 Examination, with the student ID masked" loading="lazy" width="431" height="560"></a>
+            <figcaption><span class="mem-tag">Achievement</span><strong>Dean's Award – Semester 1, Session 2023/2024</strong></figcaption>
+          </figure>
+          <figure class="gallery-item mem-item mem-item--mint" data-category="education">
+            <a class="mem-thumb" href="images/project-information-portal.jpg" data-lightbox="gallery" data-caption="Internship project: Information Portal"><img src="images/thumbs/project-information-portal.jpg" alt="Screenshot of the information portal section with four poster cards for announcements, calendar, applications and students" loading="lazy" width="560" height="294"></a>
+            <figcaption><span class="mem-tag">Internship project</span><strong>Internship project: Information Portal</strong></figcaption>
+          </figure>
+          <figure class="gallery-item mem-item mem-item--mint" data-category="education">
+            <a class="mem-thumb" href="images/certificate-deans-award-sem2.jpg" data-lightbox="gallery" data-caption="Dean's Award – Semester 2, Session 2023/2024"><img src="images/thumbs/certificate-deans-award-sem2.jpg" alt="Dean's Award certificate from Universiti Teknologi MARA for Session 2 2023/2024, Semester 2 Examination, with the student ID masked" loading="lazy" width="412" height="560"></a>
+            <figcaption><span class="mem-tag">Achievement</span><strong>Dean's Award – Semester 2, Session 2023/2024</strong></figcaption>
+          </figure>
+          <figure class="gallery-item mem-item mem-item--mint" data-category="education">
+            <a class="mem-thumb" href="images/project-institutional-info.jpg" data-lightbox="gallery" data-caption="Internship project: Institutional Information"><img src="images/thumbs/project-institutional-info.jpg" alt="Screenshot of the institutional information page with quick statistics and the vision and mission of the college" loading="lazy" width="560" height="293"></a>
+            <figcaption><span class="mem-tag">Internship project</span><strong>Internship project: Institutional Information</strong></figcaption>
+          </figure>
+          <figure class="gallery-item mem-item mem-item--mint" data-category="education">
+            <a class="mem-thumb" href="images/certificate-industrial-training.jpg" data-lightbox="gallery" data-caption="Industrial Training Certificate – Kolej Komuniti Tanjong Karang"><img src="images/thumbs/certificate-industrial-training.jpg" alt="Certificate of appreciation from Kolej Komuniti Tanjong Karang for completing industrial training as a practical student, 27 July to 18 September 2026, with the identity card number masked" loading="lazy" width="384" height="560"></a>
+            <figcaption><span class="mem-tag">Internship</span><strong>Industrial Training Certificate – Kolej Komuniti Tanjong Karang</strong></figcaption>
+          </figure>
+          <figure class="gallery-item mem-item mem-item--mint" data-category="education">
+            <a class="mem-thumb" href="images/project-directory.jpg" data-lightbox="gallery" data-caption="Internship project: Directory"><img src="images/thumbs/project-directory.jpg" alt="Screenshot of the polytechnic directory page with a search box, a state filter and polytechnic listing cards" loading="lazy" width="560" height="294"></a>
+            <figcaption><span class="mem-tag">Internship project</span><strong>Internship project: Directory</strong></figcaption>
+          </figure>
+          <figure class="gallery-item mem-item mem-item--mint" data-category="education">
+            <a class="mem-thumb" href="images/certificate-website-development.jpg" data-lightbox="gallery" data-caption="Website Development Appreciation Certificate – Kolej Komuniti Tanjong Karang"><img src="images/thumbs/certificate-website-development.jpg" alt="Certificate of appreciation from Kolej Komuniti Tanjong Karang for developing the My Ambilan KKTK website, 27 July to 18 September 2026, with the identity card number masked" loading="lazy" width="398" height="560"></a>
+            <figcaption><span class="mem-tag">Internship</span><strong>Website Development Appreciation Certificate – Kolej Komuniti Tanjong Karang</strong></figcaption>
+          </figure>
+        </div>
+        <p class="center mt-2 form-hint">Tip: open any photo, then use the <kbd>←</kbd> <kbd>→</kbd> keys to browse and <kbd>Esc</kbd> to close.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-labelledby="footer-about">
+          <h2 id="footer-about">About this website</h2>
+          <p class="ownership">Designed and developed by Nurwahidah Razak.</p>
+          <p>This personal resume website was created as an individual project for the IMD318 course at <abbr title="Universiti Teknologi MARA">UiTM</abbr> Johor Branch, Segamat Campus.</p>
+          <p class="footer-meta">
+            <strong>Website created:</strong> <time data-created datetime="2026-11-27">27 November 2026</time><br>
+            <strong>Last updated:</strong> <time data-last-updated datetime="2026-11-27">27 November 2026</time><br>
+            <strong>Today (MYT):</strong> <span data-today>Malaysia date loads here</span>
+          </p>
+        </section>
+        <nav aria-labelledby="footer-links">
+          <h2 id="footer-links">Quick links</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li><li><a href="biodata.html">Biodata</a></li><li><a href="education.html">Education</a></li><li><a href="experience.html">Experience</a></li><li><a href="family.html">Family</a></li><li><a href="skills.html">Skills</a></li><li><a href="leadership.html">Leadership</a></li><li><a href="project.html">Project</a></li><li><a href="certificates.html">Certificates</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reflection.html">Reflection</a></li><li><a href="contact.html">Contact</a></li>
+            <li><a href="sitemap.html">Sitemap</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="footer-contact">
+          <h2 id="footer-contact">Get in touch</h2>
+          <p><a href="mailto:nurwahidahrazak3@gmail.com">nurwahidahrazak3@gmail.com</a></p>
+          <div class="social-row">
+            <a class="social-btn social-btn--wa" href="https://wa.me/601170753601" target="_blank" rel="noopener noreferrer" aria-label="Chat with me on WhatsApp (opens in a new tab)"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4.1A8 8 0 1 1 8.2 18.7z"/><path d="M9 8.5c0 3.2 3.3 6.5 6.5 6.5l1-1.6-2-1-1 .9c-1-.5-2.2-1.7-2.7-2.7l.9-1-1-2z"/></svg></a>
+            <a class="social-btn social-btn--ig" href="https://www.instagram.com/w0fs._/" target="_blank" rel="noopener noreferrer" aria-label="Visit my Instagram profile (opens in a new tab)"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></a>
+            <a class="social-btn social-btn--mail" href="mailto:nurwahidahrazak3@gmail.com" aria-label="Send me an email"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a>
+          </div>
+          <p class="mt-2"><a href="documents/resume.pdf" download data-resume>Download my resume (PDF)</a></p>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span data-year>2026</span> Nurwahidah Razak. All rights reserved.</p>
+        <p><a href="sitemap.html">Sitemap</a> · <a href="#top">Back to top</a></p>
+      </div>
+    </div>
+  </footer>
+  <button class="back-to-top" type="button" aria-label="Back to top"><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+</body>
+</html>
